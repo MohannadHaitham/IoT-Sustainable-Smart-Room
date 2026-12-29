@@ -1,12 +1,12 @@
 #include <WiFi.h>
 #include <PubSubClient.h>
 
-const char* ssid        = "mo";
-const char* password    = "123456789";
+const char* ssid        = "";
+const char* password    = "";
 const char* mqtt_server = "broker.hivemq.com";
 const int   mqtt_port   = 1883;
 
-const char* mqtt_topic  = "hu/eme014/ArduiPro";
+const char* mqtt_topic  = "";
 
 const int ledPins[4]   = {26, 25, 33, 32};
 const int motorPin     = 23;
